@@ -121,11 +121,11 @@ Google の「Apple の App Store のデータ開示要件への準備」（AdMob
 7. App functionality (Guideline 4.2): Not a website wrapper. All content is bundled and playable offline (only ads and sharing need a connection). Uses native iOS features (share sheet, App Tracking Transparency).
 
 8. Conditional features (Guideline 5.6): No hidden, dormant or remotely enabled features; the app behaves the same during review and downloads no code. Parts that appear only in some situations:
-- "CONTINUE?" screen: after losing the last life, once per game, if a rewarded ad loaded (watch for +1 life, or "Give up").
+- "CONTINUE?" screen: after losing the last life, once per game, always (it does not depend on ad loading). "Watch ad" gives +1 life; if no ad can be loaded, a message says so and "Give up" goes to the results.
 - Interstitial ad: after every second "Retry".
 - Banner ad: bottom of the title and results screens only, never during play.
 - "Ad settings" link: only where Google's consent form is required (e.g. EEA/UK).
-- Language buttons switch Japanese/English; switching apps pauses the game.
+- Language buttons switch Japanese/English; switching apps pauses the game. With a hardware keyboard, P/Esc pause, C changes the camera, V inverts pitch.
 The app contains no debug menu, no test switches and no links to other app stores.
 ```
 
