@@ -116,7 +116,7 @@ Google の「Apple の App Store のデータ開示要件への準備」（AdMob
 - Only JET STRIKE has: a 3D flight model with afterburner and fuel; catapult launches and arrested landings with refueling and rearming; dogfights with lock-on missiles; enemy carriers with anti-aircraft fire; Mach 1 speed effects.
 - Shared parts are only standard infrastructure used by many unrelated apps (Capacitor app shell, Google Mobile Ads SDK, build scripts). Binaries may look similar technically, but the games are different.
 - One app, one Bundle ID: no other versions (free/paid, regional or re-skinned) and no other accounts.
-- If one of our apps seems too similar, please tell us which one. We can provide gameplay videos or source code.
+- If one of our apps seems too similar, please tell us which one.
 
 7. App functionality (Guideline 4.2): Not a website wrapper. All content is bundled and playable offline (only ads and sharing need a connection). Uses native iOS features (share sheet, App Tracking Transparency).
 
