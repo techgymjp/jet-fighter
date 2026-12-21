@@ -198,8 +198,21 @@
   if (isTouch) document.body.classList.add('touch');
   $('pause').addEventListener('pointerdown', () => setPaused(false));
 
-  // タイトル画面の言語切り替え
-  document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => I18N.setLang(b.dataset.lang)));
+  // ボタンの文字が長い言語では、ボタンに収まるまで文字を小さくする（単語の途中では折り返さない）
+  function fitBtns() {
+    document.querySelectorAll('#btns button').forEach(b => {
+      b.style.fontSize = '';
+      let s = parseFloat(getComputedStyle(b).fontSize);
+      while ((b.scrollWidth > b.clientWidth || b.scrollHeight > b.clientHeight) && s > 9) { s -= 0.5; b.style.fontSize = s + 'px'; }
+    });
+  }
+  addEventListener('resize', () => { if (!$('touch').classList.contains('hidden')) fitBtns(); });
+
+  // タイトル画面の言語切り替え（各言語の名前はその言語で表示する）
+  const langSel = $('langSel');
+  I18N.LANGS.forEach(l => { const o = document.createElement('option'); o.value = l; o.textContent = I18N_DICT[l]['lang.name']; langSel.appendChild(o); });
+  langSel.value = I18N.lang;
+  langSel.addEventListener('change', () => I18N.setLang(langSel.value));
 
   // どのビルドが入っているか分かるよう、アプリ版はタイトル画面にバージョンを出す
   if (window.APP_VERSION && window.APP_VERSION !== 'dev') $('buildInfo').textContent = window.APP_VERSION;
@@ -280,7 +293,13 @@
   // ---------------------------------------------------------------- メッセージ
   let msgT = 0;
   function showMsg(main, sub, dur) {
-    if (main !== null) $('centerMsg').textContent = main;
+    if (main !== null) {
+      // 長い言語でも 1 行で画面に収まるように、はみ出すときは文字を小さくする
+      const c = $('centerMsg');
+      c.textContent = main; c.style.fontSize = '';
+      let s = parseFloat(getComputedStyle(c).fontSize);
+      while (c.scrollWidth > c.clientWidth && s > 14) { s -= 2; c.style.fontSize = s + 'px'; }
+    }
     $('subMsg').textContent = sub || '';
     $('centerMsg').style.opacity = main ? 1 : 0;
     $('subMsg').style.opacity = sub ? 1 : 0;
@@ -311,6 +330,7 @@
     Ads.setBanner(false);
     $('hud').classList.remove('hidden');
     $('touch').classList.toggle('hidden', !isTouch);
+    fitBtns();
     spawnStage();
     resupply();
     enterDeck(false);
@@ -620,10 +640,10 @@
         for (let i = 0; i < 20; i++) FX.steam(p.pos, 1);
         return;
       }
-      const t = Math.min(1, L.s / L.len);
-      L.curve.getPointAt(t, _v1);
-      const tan = L.curve.getTangentAt(t, _v2);
-      const tan2 = L.curve.getTangentAt(Math.min(1, t + 30 / L.len), _v3);
+      const k = Math.min(1, L.s / L.len); // t（翻訳）と名前が重なると着艦の瞬間にエラーになる
+      L.curve.getPointAt(k, _v1);
+      const tan = L.curve.getTangentAt(k, _v2);
+      const tan2 = L.curve.getTangentAt(Math.min(1, k + 30 / L.len), _v3);
       const turn = _v4.crossVectors(tan, tan2).y;
       p.vel.subVectors(_v1, p.pos).divideScalar(Math.max(dt, 1e-4));
       p.pos.copy(_v1);

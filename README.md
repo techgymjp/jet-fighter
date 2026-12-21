@@ -27,11 +27,13 @@
 
 スマートフォン・タブレットではタッチ操作（左側の仮想スティック＋右側のボタン）に対応しています。
 
-## 表示言語（日本語 / 英語）
+## 表示言語（15 言語）
 
-端末やブラウザの言語が日本語なら日本語、それ以外なら英語で表示します。タイトル画面の「日本語 / English」でいつでも切り替えられ、選んだ言語は次回も使われます。
-文章はすべて `js/i18n.js` の翻訳表にまとまっています。言語を増やすときは、ここに新しい言語の表を追加します。
-タイトル画面のプライバシーポリシーへのリンクも言語に合わせて切り替わります（日本語: https://techgym.jp/privacy-policy/ 、英語: https://techgym.jp/privacy-policy-en/ 。`js/i18n.js` の `url.privacy`）。
+日本語・英語・スペイン語・ポルトガル語・ドイツ語・フランス語・イタリア語・韓国語・中国語（繁体字）・インドネシア語・ロシア語・ベトナム語・トルコ語・タイ語・アラビア語に対応しています。
+URL の `?lang=xx` → 前回選んだ言語 → 端末やブラウザの言語 → 英語 の順に決まり、タイトル画面の 🌐 のプルダウンでいつでも切り替えられます。アラビア語は右から左（`dir="rtl"`）で表示します（計器の並びは左から右のまま）。
+文章は言語ごとに `js/lang/<言語>.js` に分かれています。言語を増やすときは `js/lang/en.js` をコピーして訳し、`index.html` の読み込みと `js/i18n.js` の `LANGS` に足します。タッチ操作のボタンは、文字が長い言語ではボタンに収まるまで自動で文字を小さくします。
+Android のアプリ名は `android/app/src/main/res/values-<言語>/strings.xml`（ブランド名なので全言語「JET STRIKE」）。
+タイトル画面のプライバシーポリシーへのリンクも言語に合わせて切り替わります（日本語: https://techgym.jp/privacy-policy/ 、英語: https://techgym.jp/privacy-policy-en/ 。`js/lang/<言語>.js` の `url.privacy`。日本語以外は英語版）。
 
 ## ゲームの流れ
 
@@ -125,6 +127,7 @@ npm run android:open   # Android Studio で開く
    広告を入れているので「広告を含む」の申告、データセーフティでの広告 ID の申告、デベロッパーのサイトへの app-ads.txt の設置も必要です）
 
 ストアに載せる画像（アイコン・フィーチャーグラフィック・日英のスクリーンショット）と掲載文の下書きは `docs/store/` にあります（`docs/store/listing.md`）。
+15 言語の Google Play 用素材は `docs/store/play/<言語コード>/`（`screenshots/1.jpg`〜`6.jpg` 1920×1080 と `feature-graphic.png` 1024×500）、掲載文の案は `docs/store/listings/listings.json` にあり、techgymjp/play-publisher の「Upload store listing」で登録します。
 
 バージョン番号（versionCode）は Actions の実行回数が自動で使われます。表示用のバージョン名は `package.json` の `version` です。
 
@@ -162,7 +165,8 @@ js/models.js      戦闘機・空母・海・空・雲のモデル生成
 js/audio.js       効果音（WebAudio 合成）
 js/ads.js         Google AdMob 広告（Android アプリのみ）
 js/ads-config.js  広告のモード（test / production）
-js/i18n.js        表示言語（日本語 / 英語）の翻訳表
+js/i18n.js        表示言語の選び方・切り替え
+js/lang/*.js      15 言語の文言（言語ごとに 1 ファイル）
 js/vendor/        Three.js r160（MIT License）
 icon.svg          アプリアイコンの元画像（assets/ に Android 用の元画像）
 android/          Android アプリのプロジェクト（Capacitor）

@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- ホーム画面に出るアプリ名。ブランド名なので全言語でラテン文字のまま（ストアの登録名の先頭と同じ） -->
+    <string name="app_name">JET STRIKE</string>
+    <string name="title_activity_main">JET STRIKE</string>
+</resources>

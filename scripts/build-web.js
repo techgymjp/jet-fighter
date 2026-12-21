@@ -29,7 +29,7 @@ if (app) {
     fs.writeFileSync(f, kept.join('\n'));
   };
   strip('index.html', 'id="storeLinks"');        // Google Play へのリンク
-  strip('js/i18n.js', "'title.getAndroid'");     // その文言
+  for (const f of fs.readdirSync(path.join(out, 'js', 'lang'))) strip(`js/lang/${f}`, "'title.getAndroid'"); // その文言（全言語）
   strip('js/main.js', '@web-only');                // 撮影・テスト用の window.__game など
 }
 console.log(`built web assets into www/ (${app ? 'app' : 'web'}, ads: ${mode}, version: ${version})`);
