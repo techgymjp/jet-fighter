@@ -50,7 +50,7 @@
   'tip.mach': "Garde la postcombustion au-delà de Mach 1 pour voir le cône de vapeur.",
   'tip.resupply': "Apponter recharge carburant, munitions et blindage. Ravitaille-toi souvent et pars à l'assaut du porte-avions suivant !",
   'share.title': "JET STRIKE",
-  'share.text': "J'ai fait {score} pts sur JET STRIKE ! {kills} victoires, {sunk} porte-avions coulés — Grade : {rank} ✈🔥 #JETSTRIKE",
+  'share.text': "J'ai fait {score} pts sur JET STRIKE ! {kills} victoires, {sunk} porte-avions coulés — Grade : {rank} ✈🔥 #JETSTRIKE #techgym",
   'share.dialog': "Partage ton résultat",
   'cont.lead': "Regarde une pub pour gagner +1 vie et redécoller de ton porte-avions<br><small>(une fois par partie)</small>",
   'cont.watch': "▶ Voir une pub et continuer",

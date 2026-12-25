@@ -47,11 +47,14 @@ Android のアプリ名は `android/app/src/main/res/values-<言語>/strings.xml
 
 燃料がゼロになるとエンジンが停止し滑空状態になります。墜落・撃墜で残機が減り、0 になるとゲームオーバーです。
 
-ゲームオーバー画面には、スコア・称号・撃墜数や最高速度などの戦績表・次回へのヒントを表示します。「シェア」ボタンでは、スマホなど共有機能のある端末では共有シート（対応端末は最後の瞬間の画像つき）、それ以外では X の投稿画面が開きます。シェアにはゲーム紹介記事の URL（https://techgym.jp/column/claude-code-game-jet-fighter/）が付きます。
+ゲームオーバー画面には、スコア・称号・撃墜数や最高速度などの戦績表・次回へのヒントを表示します。「シェア」ボタンでは、スマホなど共有機能のある端末では共有シート（対応端末は最後の瞬間の画像つき）、それ以外では X の投稿画面が開きます。シェアには Web 版の URL（https://techgymjp.github.io/jet-fighter/）と、ハッシュタグ #JETSTRIKE #techgym が付きます（全言語）。
 
-## Web 版の公開（Vercel）
+## Web 版の公開（GitHub Pages）
 
-`vercel.json` で、Vercel が `npm run build` を実行して `www/` を公開するよう設定しています（Android アプリに同梱するのと同じファイルです）。
+Web 版は https://techgymjp.github.io/jet-fighter/ で公開しています。既定ブランチに push すると `.github/workflows/pages.yml` が `npm run build` で `www/` を作り、GitHub Pages に載せます（Android アプリに同梱するのと同じファイルです）。
+リポジトリの Settings → Pages の「Source」は「GitHub Actions」にします。
+
+以前は Vercel で公開していました。Google Play・AdMob に登録済みの URL が Vercel を指していることがあるため、Vercel のプロジェクトと `vercel.json` は消さずに残しています（Vercel 側も同じ内容で更新され続けます）。
 
 ## Android 版（Google Play 配布用）
 

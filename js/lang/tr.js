@@ -50,7 +50,7 @@
   'tip.mach': "Art yakıcıyı basılı tutup Mach 1'i geç, buhar konisini gör.",
   'tip.resupply': "İniş yakıtı, mühimmatı ve zırhı yeniler. Sık sık ikmal yap ve sıradaki gemiye saldır!",
   'share.title': "JET STRIKE",
-  'share.text': "JET STRIKE'ta {score} puan yaptım! {kills} düşman düşürdüm, {sunk} gemi batırdım — Rütbe: {rank} ✈🔥 #JETSTRIKE",
+  'share.text': "JET STRIKE'ta {score} puan yaptım! {kills} düşman düşürdüm, {sunk} gemi batırdım — Rütbe: {rank} ✈🔥 #JETSTRIKE #techgym",
   'share.dialog': "Sonucunu paylaş",
   'cont.lead': "Reklam izle, +1 can kazan ve gemiden yeniden kalk<br><small>(oyun başına bir kez)</small>",
   'cont.watch': "▶ Reklam izle ve devam et",

@@ -50,7 +50,7 @@
   'tip.mach': "Segure o pós-combustor até passar de Mach 1 para ver o cone de vapor.",
   'tip.resupply': "Pousar recupera combustível, munição e blindagem. Reabasteça sempre e parta para o próximo porta-aviões!",
   'share.title': "JET STRIKE",
-  'share.text': "Fiz {score} pts no JET STRIKE! {kills} abates, {sunk} porta-aviões afundados — Patente: {rank} ✈🔥 #JETSTRIKE",
+  'share.text': "Fiz {score} pts no JET STRIKE! {kills} abates, {sunk} porta-aviões afundados — Patente: {rank} ✈🔥 #JETSTRIKE #techgym",
   'share.dialog': "Compartilhe seu resultado",
   'cont.lead': "Assista a um anúncio para ganhar +1 vida e decolar de novo do seu porta-aviões<br><small>(uma vez por partida)</small>",
   'cont.watch': "▶ Ver anúncio e continuar",

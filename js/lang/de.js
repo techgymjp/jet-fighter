@@ -50,7 +50,7 @@
   'tip.mach': "Halte den Nachbrenner über Mach 1 hinaus, um den Dampfkegel zu sehen.",
   'tip.resupply': "Landen füllt Sprit, Munition und Panzerung auf. Versorg dich oft und nimm dir den nächsten Träger vor!",
   'share.title': "JET STRIKE",
-  'share.text': "Ich habe {score} Punkte in JET STRIKE geholt! {kills} Abschüsse, {sunk} Träger versenkt – Rang: {rank} ✈🔥 #JETSTRIKE",
+  'share.text': "Ich habe {score} Punkte in JET STRIKE geholt! {kills} Abschüsse, {sunk} Träger versenkt – Rang: {rank} ✈🔥 #JETSTRIKE #techgym",
   'share.dialog': "Ergebnis teilen",
   'cont.lead': "Sieh dir eine Werbung an, um +1 Leben zu bekommen und erneut von deinem Träger zu starten<br><small>(einmal pro Spiel)</small>",
   'cont.watch': "▶ Werbung ansehen & weiter",

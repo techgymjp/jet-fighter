@@ -50,7 +50,7 @@
   'tip.mach': "持續開啟後燃器突破 1 馬赫，就能看到音爆雲。",
   'tip.resupply': "降落後燃料、彈藥、裝甲全部恢復。勤加補給，前往下一艘敵航艦！",
   'share.title': "JET STRIKE",
-  'share.text': "我在 JET STRIKE 拿下 {score} 分！擊落 {kills} 架、擊沉敵航艦 {sunk} 艘——稱號：{rank} ✈🔥 #JETSTRIKE",
+  'share.text': "我在 JET STRIKE 拿下 {score} 分！擊落 {kills} 架、擊沉敵航艦 {sunk} 艘——稱號：{rank} ✈🔥 #JETSTRIKE #techgym",
   'share.dialog': "分享結果",
   'cont.lead': "觀看廣告即可獲得 +1 條命，從母艦再次出擊<br><small>（每場限一次）</small>",
   'cont.watch': "▶ 觀看廣告繼續",

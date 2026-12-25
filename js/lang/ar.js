@@ -50,7 +50,7 @@
   'tip.mach': "واصل تشغيل الحارق اللاحق متجاوزًا MACH 1 لترى مخروط البخار.",
   'tip.resupply': "الهبوط يعيد الوقود والذخيرة والدروع. تزوّد كثيرًا وانطلق نحو الحاملة التالية!",
   'share.title': "JET STRIKE",
-  'share.text': "حققت {score} نقطة في JET STRIKE! الإسقاطات: {kills}، الحاملات المُغرَقة: {sunk} — الرتبة: {rank} ✈🔥 #JETSTRIKE",
+  'share.text': "حققت {score} نقطة في JET STRIKE! الإسقاطات: {kills}، الحاملات المُغرَقة: {sunk} — الرتبة: {rank} ✈🔥 #JETSTRIKE #techgym",
   'share.dialog': "شارك نتيجتك",
   'cont.lead': "شاهد إعلانًا لتحصل على محاولة إضافية +1 وتنطلق مجددًا من حاملتك<br><small>(مرة واحدة لكل لعبة)</small>",
   'cont.watch': "▶ شاهد إعلانًا لتكمل",

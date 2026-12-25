@@ -50,7 +50,7 @@
   'tip.mach': "アフターバーナーを踏み続けてマッハ 1 を突破すると、衝撃雲が出るぞ。",
   'tip.resupply': "着艦すれば燃料・弾薬・装甲がすべて回復。こまめに補給して次の敵空母へ！",
   'share.title': "JET STRIKE 〜音速の翼〜",
-  'share.text': "JET STRIKE 〜音速の翼〜 で {score}点！ 撃墜{kills}機・敵空母{sunk}隻撃沈 称号「{rank}」 #JETSTRIKE",
+  'share.text': "JET STRIKE 〜音速の翼〜 で {score}点！ 撃墜{kills}機・敵空母{sunk}隻撃沈 称号「{rank}」 #JETSTRIKE #techgym",
   'share.dialog': "結果をシェア",
   'cont.lead': "広告を見ると、残機 +1 で母艦から再出撃できます<br><small>（1 ゲームにつき 1 回まで）</small>",
   'cont.watch': "▶ 広告を見て続行",

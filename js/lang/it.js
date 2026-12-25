@@ -50,7 +50,7 @@
   'tip.mach': "Tieni il postbruciatore oltre Mach 1 per vedere il cono di vapore.",
   'tip.resupply': "Atterrando ripristini carburante, munizioni e corazza. Rifornisciti spesso e punta alla prossima portaerei!",
   'share.title': "JET STRIKE",
-  'share.text': "Ho fatto {score} punti in JET STRIKE! {kills} abbattimenti, {sunk} portaerei affondate — Grado: {rank} ✈🔥 #JETSTRIKE",
+  'share.text': "Ho fatto {score} punti in JET STRIKE! {kills} abbattimenti, {sunk} portaerei affondate — Grado: {rank} ✈🔥 #JETSTRIKE #techgym",
   'share.dialog': "Condividi il tuo risultato",
   'cont.lead': "Guarda un annuncio per avere +1 vita e ripartire dalla tua portaerei<br><small>(una volta per partita)</small>",
   'cont.watch': "▶ Continua con un annuncio",

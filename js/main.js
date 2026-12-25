@@ -422,7 +422,7 @@
   // ---------------------------------------------------------------- 結果シェア
   let shotBlob = null;
   // シェア時はゲームを紹介している記事ページへ誘導する
-  const SHARE_URL = 'https://techgym.jp/column/claude-code-game-jet-fighter/';
+  const SHARE_URL = 'https://techgymjp.github.io/jet-fighter/'; // Web 版（GitHub Pages）
   function rankOf(score) {
     const steps = [500, 1500, 4000, 8000, 15000];
     return t('rank.' + steps.filter(v => score >= v).length);

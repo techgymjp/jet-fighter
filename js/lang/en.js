@@ -50,7 +50,7 @@
   'tip.mach': "Hold the afterburner past Mach 1 to see the vapor cone.",
   'tip.resupply': "Landing restores fuel, ammo and armor. Resupply often and go after the next carrier!",
   'share.title': "JET STRIKE",
-  'share.text': "I scored {score} pts in JET STRIKE! {kills} kills, {sunk} carriers sunk — Rank: {rank} ✈🔥 #JETSTRIKE",
+  'share.text': "I scored {score} pts in JET STRIKE! {kills} kills, {sunk} carriers sunk — Rank: {rank} ✈🔥 #JETSTRIKE #techgym",
   'share.dialog': "Share your result",
   'cont.lead': "Watch an ad to get +1 life and launch again from your carrier<br><small>(once per game)</small>",
   'cont.watch': "▶ Watch ad to continue",

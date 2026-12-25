@@ -279,7 +279,7 @@ JET STRIKE の iOS 版で行ったことです。Android 版ができていれ�
 - **`capacitor.config.json`**：`"ios": { "backgroundColor": "#000000" }`
 - **`package.json`** の scripts：
   - `ios:sync`：`npm run build:app && npx cap sync ios`（テスト広告）
-  - `build:app`：`node scripts/build-web.js --app`。**アプリに入れるファイルからは、Web 版だけの要素（他ストアへのリンク、撮影・テスト用の `window.__game` など。main.js では行末に `// @web-only` を付けた行）を取り除く**。非表示にするだけでは「審査で見えない機能」として Guideline 5.6 で却下される。Android・iOS の sync とワークフローもすべて `build:app` を使う。Vercel（Web 版）は今までどおり `npm run build`
+  - `build:app`：`node scripts/build-web.js --app`。**アプリに入れるファイルからは、Web 版だけの要素（他ストアへのリンク、撮影・テスト用の `window.__game` など。main.js では行末に `// @web-only` を付けた行）を取り除く**。非表示にするだけでは「審査で見えない機能」として Guideline 5.6 で却下される。Android・iOS の sync とワークフローもすべて `build:app` を使う。Web 版（GitHub Pages。Vercel を使っていたゲームも Pages に移す）は今までどおり `npm run build`
   - `ios:release`：`ADMOB_MODE=production npm run build:app && npx cap sync ios`（本番広告。App Store 用はこちら）
   - `ios:open`：`npx cap open ios`
 - **広告（`js/ads.js`）**

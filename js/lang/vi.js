@@ -50,7 +50,7 @@
   'tip.mach': "Giữ đốt sau vượt Mach 1 để thấy nón hơi nước.",
   'tip.resupply': "Hạ cánh giúp hồi đầy nhiên liệu, đạn dược và giáp. Tiếp tế thường xuyên rồi săn tàu sân bay tiếp theo!",
   'share.title': "JET STRIKE",
-  'share.text': "Mình đạt {score} điểm trong JET STRIKE! Hạ {kills} máy bay, đánh chìm {sunk} tàu sân bay — Danh hiệu: {rank} ✈🔥 #JETSTRIKE",
+  'share.text': "Mình đạt {score} điểm trong JET STRIKE! Hạ {kills} máy bay, đánh chìm {sunk} tàu sân bay — Danh hiệu: {rank} ✈🔥 #JETSTRIKE #techgym",
   'share.dialog': "Chia sẻ kết quả",
   'cont.lead': "Xem quảng cáo để nhận +1 mạng và xuất kích lại từ tàu mẹ<br><small>(1 lần mỗi ván)</small>",
   'cont.watch': "▶ Xem quảng cáo để chơi tiếp",

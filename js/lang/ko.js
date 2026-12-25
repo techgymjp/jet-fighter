@@ -50,7 +50,7 @@
   'tip.mach': "애프터버너를 계속 켜고 마하 1을 돌파하면 베이퍼 콘이 생긴다.",
   'tip.resupply': "착함하면 연료·탄약·장갑이 모두 회복된다. 자주 보급하고 다음 항모를 노려라!",
   'share.title': "JET STRIKE",
-  'share.text': "JET STRIKE에서 {score}점 달성! 격추 {kills}기, 적 항모 {sunk}척 격침 — 칭호: {rank} ✈🔥 #JETSTRIKE",
+  'share.text': "JET STRIKE에서 {score}점 달성! 격추 {kills}기, 적 항모 {sunk}척 격침 — 칭호: {rank} ✈🔥 #JETSTRIKE #techgym",
   'share.dialog': "결과 공유",
   'cont.lead': "광고를 보면 목숨 +1로 모함에서 다시 출격할 수 있습니다<br><small>(게임당 1회)</small>",
   'cont.watch': "▶ 광고 보고 이어하기",

@@ -50,7 +50,7 @@
   'tip.mach': "Tahan afterburner melewati Mach 1 untuk melihat kerucut uap.",
   'tip.resupply': "Mendarat memulihkan bahan bakar, amunisi, dan armor. Sering-seringlah isi ulang, lalu serbu kapal induk berikutnya!",
   'share.title': "JET STRIKE",
-  'share.text': "Aku dapat {score} poin di JET STRIKE! {kills} musuh jatuh, {sunk} kapal induk tenggelam — Pangkat: {rank} ✈🔥 #JETSTRIKE",
+  'share.text': "Aku dapat {score} poin di JET STRIKE! {kills} musuh jatuh, {sunk} kapal induk tenggelam — Pangkat: {rank} ✈🔥 #JETSTRIKE #techgym",
   'share.dialog': "Bagikan hasilmu",
   'cont.lead': "Tonton iklan untuk dapat +1 nyawa dan terbang lagi dari kapal indukmu<br><small>(sekali per permainan)</small>",
   'cont.watch': "▶ Tonton iklan & lanjutkan",

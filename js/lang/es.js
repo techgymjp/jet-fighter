@@ -50,7 +50,7 @@
   'tip.mach': "Mantén la poscombustión hasta pasar Mach 1 y verás el cono de vapor.",
   'tip.resupply': "Al apontar recuperas combustible, munición y blindaje. ¡Reabastece seguido y ve por el siguiente portaaviones!",
   'share.title': "JET STRIKE",
-  'share.text': "¡Hice {score} pts en JET STRIKE! {kills} derribos, {sunk} portaaviones hundidos — Rango: {rank} ✈🔥 #JETSTRIKE",
+  'share.text': "¡Hice {score} pts en JET STRIKE! {kills} derribos, {sunk} portaaviones hundidos — Rango: {rank} ✈🔥 #JETSTRIKE #techgym",
   'share.dialog': "Comparte tu resultado",
   'cont.lead': "Mira un anuncio para obtener +1 vida y despegar de nuevo desde tu portaaviones<br><small>(una vez por partida)</small>",
   'cont.watch': "▶ Ver anuncio y continuar",
