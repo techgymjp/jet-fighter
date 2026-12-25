@@ -1,0 +1,17 @@
+{
+  "ja-JP": "・15 言語に対応しました（タイトル画面で切り替えられます）\n・タッチボタンや画面の文字が、長い言語でもはみ出さないようにしました\n・着艦の瞬間に表示と効果音が出ないことがある不具合を直しました\n・シェアに Web 版の URL を付けるようにしました",
+  "en-US": "- Now available in 15 languages (switch on the title screen)\n- Button and on-screen text now fits in every language\n- Fixed a bug where the touchdown message and sound sometimes did not play when landing\n- Sharing now includes a link to the web version",
+  "es-419": "- Ahora disponible en 15 idiomas (cámbialo en la pantalla de inicio)\n- Los textos de botones y pantalla ya no se salen en ningún idioma\n- Corregido un error por el que el mensaje y el sonido del apontaje a veces no aparecían\n- Al compartir se incluye el enlace a la versión web",
+  "pt-BR": "- Agora disponível em 15 idiomas (troque na tela inicial)\n- Textos de botões e da tela agora cabem em todos os idiomas\n- Corrigido um erro em que a mensagem e o som do pouso às vezes não apareciam\n- O compartilhamento agora inclui o link da versão web",
+  "de-DE": "- Jetzt in 15 Sprachen verfügbar (Umschalten im Titelbildschirm)\n- Button- und Bildschirmtexte passen jetzt in jeder Sprache\n- Fehler behoben: Meldung und Sound beim Aufsetzen fehlten manchmal\n- Beim Teilen wird jetzt der Link zur Web-Version mitgeschickt",
+  "fr-FR": "- Désormais disponible en 15 langues (à changer sur l'écran titre)\n- Les textes des boutons et de l'écran ne débordent plus, quelle que soit la langue\n- Correction d'un bug : le message et le son de l'appontage manquaient parfois\n- Le partage inclut maintenant le lien vers la version web",
+  "it-IT": "- Ora disponibile in 15 lingue (cambiala nella schermata iniziale)\n- I testi di pulsanti e schermo ora rientrano in ogni lingua\n- Corretto un errore per cui messaggio e suono dell'appontaggio a volte mancavano\n- La condivisione ora include il link alla versione web",
+  "ko-KR": "- 15개 언어를 지원합니다(타이틀 화면에서 변경)\n- 버튼과 화면의 글자가 어느 언어에서도 넘치지 않게 했습니다\n- 착함 순간에 메시지와 효과음이 나오지 않던 문제를 고쳤습니다\n- 공유할 때 웹 버전 링크가 함께 표시됩니다",
+  "zh-TW": "・支援 15 種語言（可在標題畫面切換）\n・按鈕與畫面文字在各語言下都不再超出範圍\n・修正降落瞬間有時不顯示訊息與音效的問題\n・分享時會附上網頁版連結",
+  "id": "- Kini tersedia dalam 15 bahasa (ganti di layar judul)\n- Teks tombol dan layar kini muat di semua bahasa\n- Memperbaiki bug pesan dan suara saat mendarat kadang tidak muncul\n- Berbagi kini menyertakan tautan versi web",
+  "ru-RU": "- Теперь 15 языков (переключение на титульном экране)\n- Надписи на кнопках и экране больше не выходят за края ни на одном языке\n- Исправлена ошибка: иногда не было сообщения и звука при посадке\n- При публикации теперь прикладывается ссылка на веб-версию",
+  "vi": "- Hỗ trợ 15 ngôn ngữ (đổi ở màn hình tiêu đề)\n- Chữ trên nút và màn hình không còn bị tràn ở mọi ngôn ngữ\n- Sửa lỗi đôi khi không hiện thông báo và âm thanh khi hạ cánh\n- Khi chia sẻ sẽ kèm liên kết bản web",
+  "tr-TR": "- Artık 15 dilde (başlık ekranından değiştirin)\n- Düğme ve ekran yazıları artık her dilde sığıyor\n- İniş anında mesaj ve sesin bazen çıkmaması hatası düzeltildi\n- Paylaşımda artık web sürümünün bağlantısı da var",
+  "th": "- รองรับ 15 ภาษา (เปลี่ยนได้ที่หน้าจอเริ่มต้น)\n- ข้อความบนปุ่มและหน้าจอไม่ล้นในทุกภาษา\n- แก้ปัญหาข้อความและเสียงตอนลงจอดบางครั้งไม่แสดง\n- การแชร์จะแนบลิงก์เวอร์ชันเว็บด้วย",
+  "ar": "- اللعبة متاحة الآن بـ 15 لغة (يمكن التبديل من شاشة البداية)\n- نصوص الأزرار والشاشة لم تعد تتجاوز الحدود في أي لغة\n- إصلاح خلل كانت فيه رسالة الهبوط وصوته لا يظهران أحيانًا\n- المشاركة تتضمن الآن رابط نسخة الويب"
+}
