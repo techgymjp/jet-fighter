@@ -1,5 +1,5 @@
-// 撮った画面に見出し（docs/store/play/text/<言語>.json の headlines）を入れ、docs/store/play/<言語コード>/ に書き出す
-// 使い方: NODE_PATH=$(npm root -g) node scripts/store/compose.js <撮影の出力先> docs/store/play/text . ja,en,...
+// 撮った画面に見出し（docs/store/shot-text/<言語>.json の headlines）を入れ、docs/store/play/<言語コード>/ に書き出す
+// 使い方: NODE_PATH=$(npm root -g) node scripts/store/compose.js <撮影の出力先> docs/store/shot-text . ja,en,...
 const { chromium } = require('playwright');
 const fs = require('fs'); const path = require('path');
 const [SHOTS, STORE, REPO] = process.argv.slice(2, 5); const LANGS = process.argv[5].split(',');
